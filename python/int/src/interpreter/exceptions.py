@@ -10,7 +10,7 @@ IPP: You can freely modify this file and add any additional exception classes.
 Author: Ondřej Ondryáš <iondryas@fit.vut.cz>
 """
 
-from interpreter.error_codes import ErrorCode
+from .error_codes import ErrorCode
 
 
 class InterpreterError(Exception):

@@ -15,9 +15,10 @@ from lxml import etree
 from lxml.etree import ParseError
 from pydantic import ValidationError
 
-from interpreter.error_codes import ErrorCode
-from interpreter.exceptions import InterpreterError
-from interpreter.input_model import Program
+from .error_codes import ErrorCode
+from .exceptions import InterpreterError
+from .input_model import Program, Expr
+from .types import Value
 
 logger = logging.getLogger(__name__)
 
@@ -57,5 +58,6 @@ class Interpreter:
         Executes the currently loaded program, using the provided input stream as standard input.
         """
         logger.info("Executing program")
-        # TODO: Your logic goes here.
 
+    def eval_expr(self, expr: Expr, env: dict[str, Value]) -> Value:
+        
