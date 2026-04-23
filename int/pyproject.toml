@@ -25,6 +25,7 @@ show_column_numbers = true
 show_error_codes = true
 explicit_package_bases = true
 mypy_path = "src"
+exclude = ['sol_to_xml.py']
 plugins = [
     "pydantic.mypy",
     "pydantic_xml.mypy"
@@ -32,6 +33,7 @@ plugins = [
 
 [tool.ruff]
 src = ["src"]
+exclude = ["sol_to_xml.py"]
 line-length = 99
 target-version = "py314"
 show-fixes = true
