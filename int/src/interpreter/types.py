@@ -1,4 +1,4 @@
-"""komentar xd"""
+"""Runtime value types, class definitions, and lexical environments for SOL26."""
 from __future__ import annotations
 
 from enum import IntEnum
@@ -33,7 +33,7 @@ class Environment:
         self.vars[name] = value
 
     def define_parameter(self, name: str, value: Value) -> None:
-        """define unchangable parameter in current scope"""
+        """define immutable parameter in current scope"""
         self.vars[name] = value
         self.params.add(name)
 
@@ -353,7 +353,7 @@ class NilValue(Value):
 
 
     def send(self, selector: str, arguments: list[Value], interpreter: Interpreter)-> Value | None:
-        """messages processig fo nil"""
+        """process messages for nil"""
         if selector == "asString":
             return StringValue("nil")
         if selector == "isNil":

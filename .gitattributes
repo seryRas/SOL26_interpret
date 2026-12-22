@@ -1,0 +1,10 @@
+# Course-provided FIT VUT IPP26 template files and SOL2XML parser
+tester/sol_to_xml.py linguist-vendored
+int/src/solint.py linguist-vendored
+int/src/interpreter/error_codes.py linguist-vendored
+int/src/interpreter/exceptions.py linguist-vendored
+int/src/interpreter/input_model.py linguist-vendored
+tester/src/models.ts linguist-vendored
+
+# Generated lockfile
+tester/package-lock.json linguist-generated=true

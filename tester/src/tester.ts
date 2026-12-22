@@ -1,17 +1,9 @@
 #!/usr/bin/env node
 /**
- * An integration testing script for the SOL26 interpreter.
+ * Integration testing script for the SOL26 interpreter.
  *
- * IPP: You can implement the entire tool in this file if you wish, but it is recommended to split
- *      the code into multiple files and modules as you see fit.
- *
- *      Below, you have some code to get you started with the CLI argument parsing and logging setup,
- *      but you are **free to modify it** in whatever way you like.
- *
- * Author: Ondřej Ondryáš <iondryas@fit.vut.cz>
- *
- * AI usage notice: The author used OpenAI Codex to create the implementation of this
- *                  module based on its Python counterpart.
+ * Template CLI & logging scaffolding by Ondřej Ondryáš <iondryas@fit.vut.cz>.
+ * Test discovery, filtering, execution, and reporting by Rastislav Šerý.
  */
 
 import { existsSync, lstatSync, writeFileSync, readdirSync, statSync, mkdtempSync, rmSync } from "node:fs";
@@ -254,7 +246,6 @@ function main(): void {
     logger.level = "info";
   }
 
-  // TODO: Your code for discovering and executing the test cases goes here.  
   const testFilePaths = findTestFiles(args.tests_dir, args.recursive);
   
   logger.info(`found ${testFilePaths.length} test files`);

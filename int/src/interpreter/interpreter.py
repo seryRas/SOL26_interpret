@@ -1,9 +1,7 @@
 """
 This module contains the main logic of the interpreter.
 
-IPP: You must definitely modify this file. Bend it to your will.
-
-Author: Ondřej Ondryáš <iondryas@fit.vut.cz>
+Author: Ondřej Ondryáš <iondryas@fit.vut.cz> (template)
 Author: Rastislav Šerý
 """
 
@@ -55,9 +53,6 @@ class Interpreter:
         """
         Reads the source SOL-XML file and stores it as the target program for this interpreter.
         If any program was previously loaded, it is replaced by the new one.
-
-        IPP: If you wish to run static checks on the program before execution, this is a good place
-             to call them from.
         """
         logger.info("Opening source file: %s", source_file_path)
         try:
@@ -103,7 +98,7 @@ class Interpreter:
     def execute(self, input_io: TextIO) -> None:
         """
         Executes the currently loaded program, using the provided input stream
-                                         as standard input.
+        as standard input.
         """
         logger.info("Executing program")
         self.io_stream = input_io
